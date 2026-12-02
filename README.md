@@ -18,8 +18,8 @@ Building practical products across **Machine Learning**, **Full-Stack Web Develo
 
 - 🎓 Pursuing **B.Tech in Computer Science & Engineering (Data Science)** at GLA University, Mathura *(2024 – 2028)*
 - 🏆 **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** & **Cisco Data Science Essentials**
-- 💻 Passionate about turning data and ideas into working software — from client-side FinTech dashboards and ML prediction apps to real-time EDR/SOC monitoring tools
-- 🌱 Currently building **PrepWise AI** — an AI-powered interview prep platform using React, Node.js, MongoDB & Gemini API
+- 💻 Passionate about turning data and ideas into working software — from full-stack FinTech dashboards and ML prediction apps to real-time EDR/SOC monitoring tools
+- 🌱 Currently exploring **Data Engineering (Microsoft Fabric)**, **Applied ML**, and **Full-Stack Product Building**
 
 ---
 
@@ -32,7 +32,7 @@ Building practical products across **Machine Learning**, **Full-Stack Web Develo
 | **Backend & APIs** | `Node.js` · `Express.js` · `Flask` |
 | **ML & Data** | `Pandas` · `NumPy` · `Scikit-learn` · `Matplotlib` · `Seaborn` · `Streamlit` · `Microsoft Fabric` |
 | **Security & Networking** | `Scapy` · `Packet Analysis` · `Network Monitoring` · `RBAC` · `IDS Concepts` |
-| **Databases & Tools** | `MongoDB` · `SQLite` · `Git` · `GitHub` · `Tesseract.js` · `VS Code` |
+| **Databases & Tools** | `Supabase` · `MongoDB` · `SQLite` · `Git` · `GitHub` · `Tesseract.js` · `VS Code` |
 
 ---
 
@@ -40,11 +40,11 @@ Building practical products across **Machine Learning**, **Full-Stack Web Develo
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[FINORA – Personal Budgeting & Reconciliation](https://github.com/Princepratap9627/FINORA-Personal-Budgeting-Dashboard)** | 100% client-side finance dashboard with simulated bank feeds, rule-based categorization, duplicate detection, and browser OCR (`Tesseract.js`) for receipts. | `React` `Vite` `Tailwind` `Recharts` `Tesseract.js` |
-| **[Employee Attrition Risk Analysis](https://github.com/Princepratap9627/employee-attrition-risk-analysis)** | End-to-end ML pipeline & Streamlit dashboard on IBM HR Analytics data comparing Logistic Regression, Random Forest & Gradient Boosting. | `Python` `Streamlit` `Scikit-learn` `Pandas` |
-| **[RAKSHAK – Enterprise EDR Platform](https://github.com/Princepratap9627)** *(Push repo & update link)* | Real-time EDR & SOC monitoring dashboard detecting ARP spoofing, port scans, and ICMP floods with RBAC & SQLite logging. | `Python` `Flask` `Scapy` `SQLite` `JavaScript` |
-| **[PrepWise AI – Interview Prep Platform](https://github.com/Princepratap9627)** *(In Progress)* | AI-powered interview prep platform with resume skill extraction, DSA progress tracking, and Gemini-powered mock interviews. | `React` `Node.js` `MongoDB` `Gemini API` |
-| **[Developer Portfolio](https://github.com/Princepratap9627/prince-portfolio)** | Personal portfolio website showcasing projects, skills, and experience. | `JavaScript` `HTML` `CSS` |
+| **[FINORA – Personal Budgeting & Reconciliation](https://github.com/Princepratap9627/FINORA-Personal-Budgeting-Dashboard)** | Multi-user personal finance app (INR) with Supabase Auth & PostgreSQL RLS, budgets, goals, udhaar tracker, and receipt OCR (`Tesseract.js`). | `React` `Vite` `Tailwind` `Supabase` `Recharts` |
+| **[RAKSHAK – Enterprise EDR Platform](https://github.com/Princepratap9627/RAKSHAK-EDR)** | Real-time EDR & SOC monitoring dashboard detecting ARP spoofing, port scans, and ICMP floods with RBAC & SQLite logging. | `Python` `Flask` `Scapy` `SQLite` `JavaScript` |
+| **[Employee Attrition Risk Analysis](https://github.com/Princepratap9627/employee-attrition-risk-analysis)** | End-to-end ML pipeline & dashboard on IBM HR Analytics data comparing Logistic Regression, Random Forest & Gradient Boosting. | `Python` `Flask` `Scikit-learn` `Pandas` |
+| **[Developer Portfolio](https://github.com/Princepratap9627/prince-portfolio)** | Personal portfolio website showcasing projects, skills, and certifications. | `React` `Vite` `JavaScript` `CSS` |
+| **[2D Car Driving Game](https://github.com/Princepratap9627/2D-Car-Driving-Game)** | Lightweight browser-based 2D arcade dodging game with sprite collision & keyframe road animations. | `HTML5` `CSS3` `JavaScript` |
 
 ---
 
