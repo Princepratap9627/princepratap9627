@@ -43,8 +43,9 @@ Building practical products across **Data Engineering**, **Machine Learning**, *
 | **[FINORA – Personal Budgeting & Reconciliation](https://github.com/Princepratap9627/FINORA-Personal-Budgeting-Dashboard)** | Multi-user personal finance app (INR) with Supabase Auth & PostgreSQL RLS, budgets, goals, udhaar tracker, and receipt OCR (`Tesseract.js`). | `React` `Vite` `Tailwind` `Supabase` `Recharts` |
 | **[RAKSHAK-EDR – Enterprise EDR Platform](https://github.com/Princepratap9627/RAKSHAK-EDR)** | Real-time EDR & SOC monitoring dashboard detecting ARP spoofing, port scans, and ICMP floods with RBAC, host telemetry & SQLite logging. | `Python` `Flask` `Scapy` `SQLite` `JavaScript` |
 | **[Employee Attrition Risk Analysis](https://github.com/Princepratap9627/employee-attrition-risk-analysis)** ([Live Demo](https://employee-attrition-risk-analysis-edqv.onrender.com/)) | End-to-end ML pipeline & Flask REST dashboard on IBM HR Analytics data (`1,470` records) comparing Logistic Regression (`84.4%` acc), Gradient Boosting & Random Forest. | `Python` `Flask` `Scikit-learn` `Pandas` |
-| **[Developer Portfolio](https://github.com/Princepratap9627/prince-portfolio)** | Personal portfolio website showcasing projects, skills, and verified certifications. | `React` `Vite` `JavaScript` `Tailwind` |
-| **[2D Car Driving Game](https://github.com/Princepratap9627/2D-Car-Driving-Game)** | Lightweight browser-based 2D arcade dodging game with sprite collision & keyframe road animations. | `HTML5` `CSS3` `JavaScript` |
+| **[Developer Portfolio](https://github.com/Princepratap9627/prince-portfolio)** ([Live](https://prince-portfolio-five-lake.vercel.app/)) | Personal portfolio website showcasing projects, skills, and verified certifications. | `React` `Vite` `JavaScript` `Tailwind` |
+| **[2D Car Driving Game](https://github.com/Princepratap9627/2D-Car-Driving-Game)** ([Play Live](https://princepratap9627.github.io/2D-Car-Driving-Game/)) | Lightweight browser-based 2D arcade dodging game with sprite collision & keyframe road animations. | `HTML5` `CSS3` `JavaScript` |
+| **[DSA Practice (Java)](https://github.com/Princepratap9627/dsa-practice)** | Structured Data Structures & Algorithms solutions in Java covering Arrays, Sorting, and Binary Trees / BST. | `Java` `DSA` |
 
 ---
 
