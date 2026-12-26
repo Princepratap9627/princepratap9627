@@ -31,7 +31,7 @@
 | **[Employee Attrition Risk Analysis](https://github.com/Princepratap9627/employee-attrition-risk-analysis)** ([Live Demo](https://employee-attrition-risk-analysis-edqv.onrender.com/)) | End-to-end ML pipeline & Flask REST dashboard on IBM HR Analytics data (`1,470` records) comparing Logistic Regression (`84.4%`), Gradient Boosting & Random Forest. | `Python` `Flask` `Scikit-learn` `Pandas` |
 | **[RAKSHAK-EDR – Enterprise EDR Platform](https://github.com/Princepratap9627/RAKSHAK-EDR)** | Real-time SOC monitoring HUD with RBAC (`Admin / Analyst / Cisco / Viewer`), host telemetry, threat assessment & Scapy packet detection. | `Python` `Flask` `Scapy` `SQLite` `JavaScript` |
 | **[Developer Portfolio](https://github.com/Princepratap9627/prince-portfolio)** ([Live](https://prince-portfolio-five-lake.vercel.app/)) | Dark cyber React + Tailwind portfolio with interactive 3D orb, live project previews, services inquiry & downloadable 1-page ATS resume. | `React` `Vite` `Tailwind` `Framer Motion` |
-| **[DSA Practice (Java)](https://github.com/Princepratap9627/dsa-practice)** · **[2D Car Game](https://princepratap9627.github.io/2D-Car-Driving-Game/)** | `30` compiled Java DSA programs *(Arrays, Searching, Sorting, Stacks, Strings, Trees)* plus a live HTML5 Canvas arcade game. | `Java` `DSA` `HTML5` `CSS3` `JavaScript` |
+| **[DSA Practice (Java)](https://github.com/Princepratap9627/dsa-practice)** · **[2D Car Game](https://princepratap9627.github.io/2D-Car-Driving-Game/)** | `35` compiled Java DSA programs *(Arrays, Searching, Sorting, Stacks, Strings, Trees)* plus a live HTML5 Canvas arcade game. | `Java` `DSA` `HTML5` `CSS3` `JavaScript` |
 
 ---
 
